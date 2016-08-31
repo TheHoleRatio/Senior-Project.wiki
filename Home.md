@@ -1,6 +1,6 @@
-<h1> Senior Project - FOX</H1>
-</hr>
+<h1> Senior Project - FOX</h1>
 
+<br>
 <h2>Status Update</h2>
 <ul>
 <li>Horacio Hernandez</li>
