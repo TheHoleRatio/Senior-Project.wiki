@@ -3,7 +3,7 @@
 <br>
 <h2>Status Update</h2>
 <ul>
-<li>[Horacio Hernandez](Horacio-Hernandez)</li>
+<li>Horacio Hernandez</li>
 <li>Chris Moritz</li>
 <li>Luke Kendall</li>
 </ul>
