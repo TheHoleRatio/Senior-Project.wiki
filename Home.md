@@ -9,7 +9,7 @@
    </ul>
 </ul>
 <br>
-<h2>Status Update</h2>
+<h2>Team Members</h2>
 <ul>
    <li>Horacio Hernandez</li>
    <li>Chris Moritz</li>
