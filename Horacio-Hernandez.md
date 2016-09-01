@@ -7,5 +7,6 @@
          <li>Created Git Hub Repo</li>
          <li>Created wiki page</li>
          <li>Added Members to the Team</li>
+         <li>Downloaded and installed Unity</li>
       </ul>
 </ul>
