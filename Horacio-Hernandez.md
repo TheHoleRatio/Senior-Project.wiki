@@ -2,7 +2,7 @@
 <br>
 <h2>Status Updates</h2>
 <ul>
-   <li>August 30th, 2016</li>
+   <li>September 2nd, 2016</li>
       <ul>
          <li>Created Git Hub Repo</li>
          <li>Created wiki page</li>
