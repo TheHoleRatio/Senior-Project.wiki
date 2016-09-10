@@ -14,5 +14,6 @@
          <li>Uploaded needed files on github</li>
          <li>Wrote out game plan for sprint</li>
          <li>Downloaded and installed MatLab</li>
+         <li>Played around with MatLab for understanding</li>
       </ul>
 </ul>
