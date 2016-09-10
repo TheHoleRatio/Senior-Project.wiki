@@ -9,4 +9,10 @@
          <li>Added Members to the Team</li>
          <li>Downloaded and installed Unity</li>
       </ul>
+   <li>September 9th, 2016</li>
+      <ul>
+         <li>Uploaded needed files on github</li>
+         <li>Wrote out game plan for sprint</li>
+         <li>Downloaded and installed MatLab</li>
+      </ul>
 </ul>
