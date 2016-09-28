@@ -16,4 +16,13 @@
          <li>Downloaded and installed MatLab</li>
          <li>Played around with MatLab for understanding</li>
       </ul>
+   <li>September 23rd, 2016</li>
+      <ul>
+         <li>Got the neccessary libraries up and running</li>
+         <li>Tested OpenFace Library and investigated output</li>
+      </ul>
+   <li>September 27th, 2016</li>
+      <ul>
+         <li>wrote script to parse through openface output of picture and perform delaunay's trigulation on the points </li>
+      </ul>
 </ul>
