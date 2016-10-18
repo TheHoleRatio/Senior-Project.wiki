@@ -25,4 +25,9 @@
       <ul>
          <li>wrote script to parse through openface output of picture and perform delaunay's trigulation on the points </li>
       </ul>
+  <li>October 14th, 2016</li>
+      <ul>
+          <li> Attempted to replicate picture to face on unity (looks like it didn't work, but at least something happened!)</li>
+     </ul>
+
 </ul>
