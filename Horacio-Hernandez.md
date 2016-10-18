@@ -29,5 +29,9 @@
       <ul>
           <li> Attempted to replicate picture to face on unity (looks like it didn't work, but at least something happened!)</li>
      </ul>
+  <li>To do for October 21st, 2016</li>
+      <ul>
+          <li>perform major fixes to make the unity face look more like the picture</li>
+     </ul>
 
 </ul>
