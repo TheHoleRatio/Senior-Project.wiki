@@ -1,5 +1,6 @@
-<h1> Senior Project - FOX</h1>
-<p>This project aims to develop facial recognition software that would track facial expression on a camera and replicate them onto a 3D model. The ultimate goal is to achieve this type of replication realtime</p>
+<h1> Senior Project - Facial Expression Mapping</h1>
+<p>FEM – Facial Expression Mapping is a facial tracking software that allows users to use conventional video capture tech in order to have a 3d model mirror the expressions exposed.
+</p>
 <br>
 <h2>Technologies</h2>
 <ul>
