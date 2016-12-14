@@ -1,0 +1,2 @@
+<h1>Future Goals</h1>
+<p>As we did set out to develop a real-time facial mapper, future goals for this project only be to create even more accurate mappings to models, but to also create a real-time connections so that the model can produce the results in real time. This would benefit users as they could create very expressive and intuitive expressions that owuldn't have to be scripted beforehand.</p>
