@@ -6,7 +6,7 @@
 <ul>
    <li>MATLAB</li>
    <li><a href = "https://github.com/mamunul/dest">Deformable Shape Tracking (DEST)</a></li>
-   <li><a href = "https://github.com/TadasBaltrusaitis/OpenFace>OpenFace</a></li>
+   <li><a href = "https://github.com/TadasBaltrusaitis/OpenFace">OpenFace</a></li>
    <li>Unity</li>
    <ul>
       <li>C#</li>
