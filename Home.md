@@ -5,6 +5,8 @@
 <h2>Technologies</h2>
 <ul>
    <li>MATLAB</li>
+   <li>Deformable Shape Tracking (DEST)</li>
+   <li>OpenFace</li>
    <li>Unity</li>
    <ul>
       <li>C#</li>
