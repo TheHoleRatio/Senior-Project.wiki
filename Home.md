@@ -5,7 +5,7 @@
 <h2>Technologies</h2>
 <ul>
    <li>MATLAB</li>
-   <li>[Deformable Shape Tracking (DEST)](https://github.com/mamunul/dest)</li>
+   <li>[Deformable Shape Tracking (DEST)]</li>
    <li>[OpenFace](https://github.com/TadasBaltrusaitis/OpenFace)</li>
    <li>Unity</li>
    <ul>
